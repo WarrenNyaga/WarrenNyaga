@@ -16,6 +16,8 @@ I'm a software developer focused on building practical backend APIs, CLI tools, 
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
+| [**workout-trackerui**](https://github.com/WarrenNyaga/workout-trackerui) | Full-stack workout & exercise logger ([Live Demo](https://workout-trackerui.vercel.app)) | React, Vite |
+| [**flask-workout-backend**](https://github.com/WarrenNyaga/flask-workout-backend) | REST API with JWT auth, migrations, pytest & CI | Python, Flask, SQLAlchemy |
 | [**DevPulse-CLI**](https://github.com/WarrenNyaga/DevPulse-CLI) | Command-line developer productivity and workflow tool | Python, CLI |
 | [**flask-inventory-management**](https://github.com/WarrenNyaga/flask-inventory-management) | Backend inventory tracking system with structured tests | Python, Flask |
 | [**task_manager**](https://github.com/WarrenNyaga/task_manager) | Task management application for organizing daily workflows | Python |
